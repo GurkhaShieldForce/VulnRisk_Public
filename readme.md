@@ -1,7 +1,7 @@
 # 🛡️ VulnRisk - Open Source Vulnerability Risk Assessment Platform
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
-[![License: Commercial](https://img.shields.io/badge/License-Commercial-blue.svg)](https://www.animogovcon.com)
+[![License: Commercial](https://img.shields.io/badge/License-Commercial-blue.svg)](https://www.cybergurkhas.com)
 [![Docker](https://img.shields.io/badge/Docker-Ready-blue.svg)](https://www.docker.com/)
 
 > **Stop chasing CVSS scores. Start managing real risk.**
