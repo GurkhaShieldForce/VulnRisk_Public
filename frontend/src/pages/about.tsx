@@ -655,7 +655,7 @@ const AboutPage: React.FC = () => {
               size="lg"
               className="bg-white/10 hover:bg-white/20 text-white text-lg px-8 py-3 rounded-lg border border-white/30 backdrop-blur-sm"
               onClick={() => {
-                const base = 'https://animogovcon.com/industry';
+                const base = 'https://cybegurkhas.com';
                 const url = `${base}?source=vulnrisk&subject=${encodeURIComponent('VulnRisk Enterprise License Inquiry')}`;
                 const clipboardText = 'VulnRisk Enterprise License Inquiry';
                 if (navigator.clipboard?.writeText) {
